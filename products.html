@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | AURA Cosmetics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .filter-controls {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        .filter-btn {
+            background: transparent;
+            border: 1px solid var(--glass-border);
+            color: var(--text-color);
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: var(--font-secondary);
+        }
+        .filter-btn:hover, .filter-btn.active-filter {
+            background: var(--primary-accent);
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div id="scroll-progress"></div>
+
+    <header class="glass">
+        <div class="nav-container">
+            <a href="index.html" class="logo brand-font gradient-text">AURA</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html" class="active">Products</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: 120px;">
+        <section class="reveal">
+            <h1 class="section-title brand-font">Our <span class="gradient-text">Collection</span></h1>
+            
+            <div class="filter-controls">
+                <button class="filter-btn active-filter" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="skincare">Skincare</button>
+                <button class="filter-btn" data-filter="makeup">Makeup</button>
+            </div>
+
+            <div class="grid-3">
+                <!-- Skincare -->
+                <div class="product-card glass product-item" data-category="skincare">
+                    <img src="images/product-2.png" alt="Radiance Serum" class="product-card-img" onerror="this.src='https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80';">
+                    <h3>Radiance Glow Serum</h3>
+                    <p class="product-price">$85.00</p>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+                <div class="product-card glass product-item" data-category="skincare">
+                    <img src="images/product-4.png" alt="Hydrating Cream" class="product-card-img" onerror="this.src='https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=400&q=80';">
+                    <h3>Deep Hydration Cream</h3>
+                    <p class="product-price">$65.00</p>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+                <!-- Makeup -->
+                <div class="product-card glass product-item" data-category="makeup">
+                    <img src="images/product-1.png" alt="Velvet Lipstick" class="product-card-img" onerror="this.src='https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=400&q=80';">
+                    <h3>Velvet Matte Lipstick</h3>
+                    <p class="product-price">$45.00</p>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+                <div class="product-card glass product-item" data-category="makeup">
+                    <img src="images/product-3.png" alt="Luminous Foundation" class="product-card-img" onerror="this.src='https://images.unsplash.com/photo-1512496115851-a90fb38ba796?auto=format&fit=crop&w=400&q=80';">
+                    <h3>Luminous Foundation</h3>
+                    <p class="product-price">$60.00</p>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+                <div class="product-card glass product-item" data-category="makeup">
+                    <img src="images/product-5.png" alt="Eyeshadow Palette" class="product-card-img" onerror="this.src='https://images.unsplash.com/photo-1596462502278-27bf85033e5a?auto=format&fit=crop&w=400&q=80';">
+                    <h3>Cosmic Eyeshadow Palette</h3>
+                    <p class="product-price">$75.00</p>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo brand-font gradient-text">AURA</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA Cosmetics.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

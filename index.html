@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AURA - Premium Luxury Cosmetics">
+    <title>AURA | Ultra-Modern Premium Cosmetics</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="scroll-progress"></div>
+
+    <header class="glass">
+        <div class="nav-container">
+            <a href="index.html" class="logo brand-font gradient-text">AURA</a>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="#" class="btn btn-primary">Shop Now</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Floating Particles -->
+        <div class="floating-particle" style="width: 200px; height: 200px; top: 20%; left: 10%;"></div>
+        <div class="floating-particle" style="width: 300px; height: 300px; top: 60%; right: 5%; animation-delay: 2s;"></div>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="gradient-text">Redefine Your Beauty</h1>
+                <p>Experience the future of luxury cosmetics. Immerse yourself in our premium collection of highly-pigmented, cruelty-free beauty essentials designed for the modern muse.</p>
+                <div class="hero-btns">
+                    <a href="products.html" class="btn btn-primary">Explore Collection</a>
+                    <a href="about.html" class="btn btn-glass" style="margin-left: 15px;">Our Story</a>
+                </div>
+            </div>
+            <div class="hero-visuals">
+                <div class="product-showcase-3d">
+                    <!-- Placeholder image, ideally a transparent PNG of a luxurious cosmetic item -->
+                    <img src="images/hero-perfume.png" alt="AURA Premium Perfume" class="main-product-img" onerror="this.src='https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80'; this.style.borderRadius='20px'; this.style.objectFit='cover';">
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-products reveal">
+            <h2 class="section-title brand-font"><span class="gradient-text">Featured</span> Collections</h2>
+            <div class="grid-3">
+                <div class="product-card glass">
+                    <img src="images/product-1.png" alt="Velvet Lipstick" class="product-card-img" onerror="this.src='https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=400&q=80'; this.style.borderRadius='10px'; this.style.objectFit='cover';">
+                    <h3>Velvet Matte Lipstick</h3>
+                    <p class="product-price">$45.00</p>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+                <div class="product-card glass">
+                    <img src="images/product-2.png" alt="Radiance Serum" class="product-card-img" onerror="this.src='https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80'; this.style.borderRadius='10px'; this.style.objectFit='cover';">
+                    <h3>Radiance Glow Serum</h3>
+                    <p class="product-price">$85.00</p>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+                <div class="product-card glass">
+                    <img src="images/product-3.png" alt="Luminous Foundation" class="product-card-img" onerror="this.src='https://images.unsplash.com/photo-1512496115851-a90fb38ba796?auto=format&fit=crop&w=400&q=80'; this.style.borderRadius='10px'; this.style.objectFit='cover';">
+                    <h3>Luminous Foundation</h3>
+                    <p class="product-price">$60.00</p>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+        
+        <section class="beauty-tips reveal" style="background: var(--glass-bg); backdrop-filter: blur(10px); margin: 50px 0;">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h2 class="section-title brand-font">Beauty <span class="gradient-text">Tips</span></h2>
+                <p style="font-size: 1.2rem; line-height: 1.6;">"True luxury is understanding your skin. Start with our Radiance Serum before applying foundation for an ethereal, glass-skin finish."</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo brand-font gradient-text">AURA</a>
+                <p>The future of luxury cosmetics. Elevate your everyday routine with our premium formulations.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4 class="brand-font">Explore</h4>
+                <ul>
+                    <li><a href="products.html">Skincare</a></li>
+                    <li><a href="products.html">Makeup</a></li>
+                    <li><a href="products.html">Fragrance</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4 class="brand-font">Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA Cosmetics. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
